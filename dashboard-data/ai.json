@@ -1,25 +1,20 @@
 {
-  "lastUpdated": "2026-11-23T19:03:17Z",
+  "lastUpdated": "2026-11-30T19:58:09Z",
   "summary": {
     "promptsTested": 20,
     "data1noMentions": 0,
     "data1noMentionRate": 0.0,
     "micronetMentions": 0,
     "competitorMentions": {
-      "sjekk.email": 2,
-      "dmarcstatus.no": 2,
-      "mxtoolbox": 14,
-      "easydmarc": 3,
-      "powerdmarc": 2,
-      "dmarcian": 8
+      "sjekk.email": 1,
+      "dmarcstatus.no": 1,
+      "mxtoolbox": 5,
+      "easydmarc": 2,
+      "powerdmarc": 0,
+      "dmarcian": 1
     }
   },
   "timeline": [
-    {
-      "week": "2026-W41",
-      "data1no": 0,
-      "micronet": 0
-    },
     {
       "week": "2026-W42",
       "data1no": 0,
@@ -52,6 +47,11 @@
     },
     {
       "week": "2026-W48",
+      "data1no": 0,
+      "micronet": 0
+    },
+    {
+      "week": "2026-W49",
       "data1no": 0,
       "micronet": 0
     }
