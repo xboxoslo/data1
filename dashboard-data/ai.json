@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-30T19:58:09Z",
+  "lastUpdated": "2026-12-07T20:31:40Z",
   "summary": {
     "promptsTested": 20,
     "data1noMentions": 0,
@@ -15,11 +15,6 @@
     }
   },
   "timeline": [
-    {
-      "week": "2026-W42",
-      "data1no": 0,
-      "micronet": 0
-    },
     {
       "week": "2026-W43",
       "data1no": 0,
@@ -52,6 +47,11 @@
     },
     {
       "week": "2026-W49",
+      "data1no": 0,
+      "micronet": 0
+    },
+    {
+      "week": "2026-W50",
       "data1no": 0,
       "micronet": 0
     }
