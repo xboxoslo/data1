@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T15:51:53Z",
+  "lastUpdated": "2026-12-07T20:00:51Z",
   "ownDomains": [
     {
       "domain": "data1.no",
@@ -11,7 +11,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": false,
-      "lastChecked": "2026-12-06T15:51:54Z"
+      "lastChecked": "2026-12-07T20:00:53Z"
     },
     {
       "domain": "micronet.no",
@@ -23,7 +23,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": true,
-      "lastChecked": "2026-12-06T15:51:55Z"
+      "lastChecked": "2026-12-07T20:00:54Z"
     }
   ],
   "trackedDomains": {
@@ -36,20 +36,9 @@
   },
   "weeklyChanges": {
     "improved": [],
-    "regressed": [
-      {
-        "domain": "talkmore.no",
-        "from": "p=reject",
-        "to": "p=reject",
-        "scoreDelta": -25
-      }
-    ]
+    "regressed": []
   },
   "timeline": [
-    {
-      "week": "2026-W38",
-      "rejectPercent": 53.8
-    },
     {
       "week": "2026-W39",
       "rejectPercent": 53.8
@@ -60,11 +49,11 @@
     },
     {
       "week": "2026-W41",
-      "rejectPercent": 54.4
+      "rejectPercent": 53.8
     },
     {
       "week": "2026-W42",
-      "rejectPercent": 55.1
+      "rejectPercent": 54.4
     },
     {
       "week": "2026-W43",
@@ -92,6 +81,10 @@
     },
     {
       "week": "2026-W49",
+      "rejectPercent": 55.7
+    },
+    {
+      "week": "2026-W50",
       "rejectPercent": 55.7
     }
   ]
