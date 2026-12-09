@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T18:54:49Z",
+  "lastUpdated": "2026-12-09T21:29:39Z",
   "ownDomains": [
     {
       "domain": "data1.no",
@@ -11,7 +11,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": false,
-      "lastChecked": "2026-12-08T18:54:50Z"
+      "lastChecked": "2026-12-09T21:29:40Z"
     },
     {
       "domain": "micronet.no",
@@ -23,7 +23,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": true,
-      "lastChecked": "2026-12-08T18:54:51Z"
+      "lastChecked": "2026-12-09T21:29:41Z"
     }
   ],
   "trackedDomains": {
@@ -35,7 +35,14 @@
     "rejectPercent": 56.3
   },
   "weeklyChanges": {
-    "improved": [],
+    "improved": [
+      {
+        "domain": "scandichotels.no",
+        "from": "p=missing",
+        "to": "p=reject",
+        "scoreDelta": 35
+      }
+    ],
     "regressed": []
   },
   "timeline": [
