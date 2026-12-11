@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T23:17:12Z",
+  "lastUpdated": "2026-12-11T23:48:31Z",
   "ownDomains": [
     {
       "domain": "data1.no",
@@ -11,7 +11,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": false,
-      "lastChecked": "2026-12-10T23:17:13Z"
+      "lastChecked": "2026-12-11T23:48:32Z"
     },
     {
       "domain": "micronet.no",
@@ -23,7 +23,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": true,
-      "lastChecked": "2026-12-10T23:17:14Z"
+      "lastChecked": "2026-12-11T23:48:32Z"
     }
   ],
   "trackedDomains": {
@@ -41,9 +41,22 @@
         "from": "p=missing",
         "to": "p=reject",
         "scoreDelta": 35
+      },
+      {
+        "domain": "santander.no",
+        "from": "p=reject",
+        "to": "p=reject",
+        "scoreDelta": 20
       }
     ],
-    "regressed": []
+    "regressed": [
+      {
+        "domain": "altibox.no",
+        "from": "p=reject",
+        "to": "p=reject",
+        "scoreDelta": -25
+      }
+    ]
   },
   "timeline": [
     {
@@ -56,11 +69,11 @@
     },
     {
       "week": "2026-W41",
-      "rejectPercent": 53.8
+      "rejectPercent": 54.4
     },
     {
       "week": "2026-W42",
-      "rejectPercent": 54.4
+      "rejectPercent": 55.1
     },
     {
       "week": "2026-W43",
