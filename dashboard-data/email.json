@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-11T23:48:31Z",
+  "lastUpdated": "2026-12-12T22:34:09Z",
   "ownDomains": [
     {
       "domain": "data1.no",
@@ -11,7 +11,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": false,
-      "lastChecked": "2026-12-11T23:48:32Z"
+      "lastChecked": "2026-12-12T22:34:10Z"
     },
     {
       "domain": "micronet.no",
@@ -23,7 +23,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": true,
-      "lastChecked": "2026-12-11T23:48:32Z"
+      "lastChecked": "2026-12-12T22:34:11Z"
     }
   ],
   "trackedDomains": {
@@ -49,14 +49,7 @@
         "scoreDelta": 20
       }
     ],
-    "regressed": [
-      {
-        "domain": "altibox.no",
-        "from": "p=reject",
-        "to": "p=reject",
-        "scoreDelta": -25
-      }
-    ]
+    "regressed": []
   },
   "timeline": [
     {
