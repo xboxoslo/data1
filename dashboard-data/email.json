@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-13T22:02:46Z",
+  "lastUpdated": "2026-12-15T02:24:50Z",
   "ownDomains": [
     {
       "domain": "data1.no",
@@ -11,7 +11,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": false,
-      "lastChecked": "2026-12-13T22:02:48Z"
+      "lastChecked": "2026-12-15T02:24:51Z"
     },
     {
       "domain": "micronet.no",
@@ -23,7 +23,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": true,
-      "lastChecked": "2026-12-13T22:02:49Z"
+      "lastChecked": "2026-12-15T02:24:51Z"
     }
   ],
   "trackedDomains": {
@@ -37,13 +37,7 @@
   "weeklyChanges": {
     "improved": [
       {
-        "domain": "scandichotels.no",
-        "from": "p=missing",
-        "to": "p=reject",
-        "scoreDelta": 35
-      },
-      {
-        "domain": "talkmore.no",
+        "domain": "mattilsynet.no",
         "from": "p=reject",
         "to": "p=reject",
         "scoreDelta": 25
@@ -55,24 +49,27 @@
         "scoreDelta": 20
       }
     ],
-    "regressed": []
+    "regressed": [
+      {
+        "domain": "talkmore.no",
+        "from": "p=reject",
+        "to": "p=reject",
+        "scoreDelta": -25
+      }
+    ]
   },
   "timeline": [
-    {
-      "week": "2026-W39",
-      "rejectPercent": 53.8
-    },
     {
       "week": "2026-W40",
       "rejectPercent": 53.8
     },
     {
       "week": "2026-W41",
-      "rejectPercent": 54.4
+      "rejectPercent": 53.8
     },
     {
       "week": "2026-W42",
-      "rejectPercent": 55.1
+      "rejectPercent": 54.4
     },
     {
       "week": "2026-W43",
@@ -104,6 +101,10 @@
     },
     {
       "week": "2026-W50",
+      "rejectPercent": 56.3
+    },
+    {
+      "week": "2026-W51",
       "rejectPercent": 56.3
     }
   ]
