@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T02:24:50Z",
+  "lastUpdated": "2026-12-15T03:11:44Z",
   "ownDomains": [
     {
       "domain": "data1.no",
@@ -11,7 +11,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": false,
-      "lastChecked": "2026-12-15T02:24:51Z"
+      "lastChecked": "2026-12-15T03:11:45Z"
     },
     {
       "domain": "micronet.no",
@@ -23,7 +23,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": true,
-      "lastChecked": "2026-12-15T02:24:51Z"
+      "lastChecked": "2026-12-15T03:11:46Z"
     }
   ],
   "trackedDomains": {
