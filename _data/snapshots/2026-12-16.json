@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "timestamp": "2026-12-16T02:19:28.505878+00:00",
+  "timestamp": "2026-12-16T17:05:42.630713+00:00",
   "domain_count": 158,
   "results": [
     {
@@ -924,13 +924,13 @@
     },
     {
       "domain": "talkmore.no",
-      "score": 80,
-      "grade": "A",
+      "score": 55,
+      "grade": "C",
       "checks": {
         "spf": {
-          "present": true,
-          "record": "v=spf1 include:spf.protection.outlook.com include:spf.sendinblue.com include:spf.mail.jcloud.no ip4:217.65.225.228/31 ip4:213.179.60.5 include:spf1.talkmore.no -all",
-          "all_qualifier": "-"
+          "present": false,
+          "record": null,
+          "all_qualifier": null
         },
         "dmarc": {
           "present": true,
@@ -1011,7 +1011,7 @@
         },
         "dmarc": {
           "present": true,
-          "record": "v=DMARC1; p=quarantine; sp=reject; fo=1;",
+          "record": "v=DMARC1; p=quarantine; sp=reject; rua=mailto:dmarc.rua@skatteetaten.no;",
           "policy": "quarantine",
           "pct": 100
         },
@@ -3752,7 +3752,7 @@
         },
         "dmarc": {
           "present": true,
-          "record": "v=DMARC1; p=reject; aspf=s; adkim=s; ri=86400; rua=mailto:c22187dc@in.mailhardener.com",
+          "record": "v=DMARC1; p=reject; aspf=s; adkim=s; rua=mailto:c22187dc@in.mailhardener.com",
           "policy": "reject",
           "pct": 100
         },
@@ -5590,7 +5590,7 @@
         },
         "bimi": {
           "present": true,
-          "record": "v=BIMI1;l=https://hostedbimi.com/297/0a664763-5cab-4514-bed9-dc181be64b19.svg;a=https://hostedbimi.com/297/b8128eac-0019-47e1-87de-925a6fd6dd30.pem;"
+          "record": "v=BIMI1;l=https://hostedbimi.com/297/c4f7cfb2-6b9a-454d-aa15-3dd023cf5696.svg;a=https://hostedbimi.com/297/b8128eac-0019-47e1-87de-925a6fd6dd30.pem;"
         }
       }
     },
@@ -5905,12 +5905,12 @@
     }
   ],
   "summary": {
-    "avg_score": 65.60126582278481,
+    "avg_score": 65.44303797468355,
     "grade_distribution": {
       "A+": 27,
-      "A": 41,
+      "A": 40,
       "B": 14,
-      "C": 31,
+      "C": 32,
       "D": 26,
       "F": 19
     },
