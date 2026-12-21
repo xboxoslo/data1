@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T03:13:01Z",
+  "lastUpdated": "2026-12-21T16:41:06Z",
   "summary": {
     "promptsTested": 20,
     "data1noMentions": 0,
@@ -8,18 +8,13 @@
     "competitorMentions": {
       "sjekk.email": 1,
       "dmarcstatus.no": 1,
-      "mxtoolbox": 2,
-      "easydmarc": 1,
+      "mxtoolbox": 5,
+      "easydmarc": 2,
       "powerdmarc": 0,
-      "dmarcian": 1
+      "dmarcian": 2
     }
   },
   "timeline": [
-    {
-      "week": "2026-W44",
-      "data1no": 0,
-      "micronet": 0
-    },
     {
       "week": "2026-W45",
       "data1no": 0,
@@ -52,6 +47,11 @@
     },
     {
       "week": "2026-W51",
+      "data1no": 0,
+      "micronet": 0
+    },
+    {
+      "week": "2026-W52",
       "data1no": 0,
       "micronet": 0
     }
