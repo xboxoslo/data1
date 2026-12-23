@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T14:27:47Z",
+  "lastUpdated": "2026-12-23T14:11:08Z",
   "ownDomains": [
     {
       "domain": "data1.no",
@@ -11,7 +11,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": false,
-      "lastChecked": "2026-12-22T14:27:47Z"
+      "lastChecked": "2026-12-23T14:11:08Z"
     },
     {
       "domain": "micronet.no",
@@ -23,7 +23,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": true,
-      "lastChecked": "2026-12-22T14:27:48Z"
+      "lastChecked": "2026-12-23T14:11:08Z"
     }
   ],
   "trackedDomains": {
@@ -35,14 +35,7 @@
     "rejectPercent": 56.3
   },
   "weeklyChanges": {
-    "improved": [
-      {
-        "domain": "talkmore.no",
-        "from": "p=reject",
-        "to": "p=reject",
-        "scoreDelta": 25
-      }
-    ],
+    "improved": [],
     "regressed": []
   },
   "timeline": [
