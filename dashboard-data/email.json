@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T13:47:50Z",
+  "lastUpdated": "2026-12-28T17:04:14Z",
   "ownDomains": [
     {
       "domain": "data1.no",
@@ -11,7 +11,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": false,
-      "lastChecked": "2026-12-27T13:47:51Z"
+      "lastChecked": "2026-12-28T17:04:15Z"
     },
     {
       "domain": "micronet.no",
@@ -23,7 +23,7 @@
       "mtaSts": true,
       "tlsRpt": true,
       "bimi": true,
-      "lastChecked": "2026-12-27T13:47:51Z"
+      "lastChecked": "2026-12-28T17:04:16Z"
     }
   ],
   "trackedDomains": {
@@ -47,12 +47,8 @@
   },
   "timeline": [
     {
-      "week": "2026-W41",
-      "rejectPercent": 54.4
-    },
-    {
       "week": "2026-W42",
-      "rejectPercent": 55.1
+      "rejectPercent": 54.4
     },
     {
       "week": "2026-W43",
@@ -87,11 +83,11 @@
       "rejectPercent": 56.3
     },
     {
-      "week": "2026-W51",
+      "week": "2026-W52",
       "rejectPercent": 56.3
     },
     {
-      "week": "2026-W52",
+      "week": "2026-W53",
       "rejectPercent": 56.3
     }
   ]
